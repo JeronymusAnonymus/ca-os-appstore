@@ -1,0 +1,11 @@
+{
+  "id": "passwords",
+  "name": "Gerador de palavras-passe",
+  "description": "Gera palavras-passe fortes e mede a força delas.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

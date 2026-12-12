@@ -1,0 +1,11 @@
+{
+  "id": "snake",
+  "name": "Cobra",
+  "description": "O clássico jogo da cobra no ambiente de trabalho.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

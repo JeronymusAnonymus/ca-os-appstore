@@ -1,0 +1,11 @@
+{
+  "id": "morse",
+  "name": "Código Morse",
+  "description": "Traduz texto para código Morse e vice-versa.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}
