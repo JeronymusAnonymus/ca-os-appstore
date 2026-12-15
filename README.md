@@ -73,6 +73,56 @@ when adding or renaming an app.
 | `passwords` | Palavras-passe | Gera palavras-passe fortes e mede a força delas. |
 | `morse` | Código Morse | Traduz texto para código Morse e vice-versa. |
 | `snake` | Cobra | O clássico jogo da cobra no ambiente de trabalho. |
+| `notas_rapidas` | Notas rápidas | Notas curtas guardadas localmente. |
+| `lista_compras` | Lista de compras | Lista de compras guardada localmente. |
+| `habitos` | Hábitos | Regista hábitos diários e sequências. |
+| `diario` | Diário | Diário pessoal guardado localmente. |
+| `despesas` | Despesas | Regista despesas e vê o total. |
+| `orcamento` | Orçamento mensal | Planeia o orçamento do mês. |
+| `moedas` | Conversor de moedas | Converte moedas com taxas offline indicativas. |
+| `bases` | Bases numéricas | Converte entre binário, octal, decimal e hexadecimal. |
+| `binario` | Texto binário | Texto para binário e vice-versa. |
+| `romano` | Números romanos | Converte números romanos e árabes. |
+| `percentagens` | Percentagens | Cálculos rápidos de percentagens. |
+| `regra_tres` | Regra de três | Resolve regras de três simples. |
+| `imc` | IMC | Calcula o índice de massa corporal. |
+| `idade` | Idade exata | Idade exata em anos, meses e dias. |
+| `datas` | Diferença de datas | Dias entre duas datas. |
+| `fuso` | Fusos horários | Hora em várias cidades (offsets fixos). |
+| `uuid` | Gerador UUID | Gera identificadores UUID v4. |
+| `nomes` | Gerador de nomes | Nomes aleatórios para personagens e projetos. |
+| `dados` | Dados | Lança dados de vários tamanhos. |
+| `cara_coroa` | Cara ou coroa | Lança uma moeda. |
+| `roleta` | Roleta de escolhas | Escolhe uma opção da tua lista. |
+| `frase_passe` | Frase-passe | Gera frases-passe fáceis de memorizar. |
+| `json_format` | JSON formatador | Formata e valida JSON. |
+| `regex` | Regex tester | Testa expressões regulares em texto. |
+| `markdown` | Markdown | Pré-visualização simples de Markdown. |
+| `maiusculas` | Maiúsculas e minúsculas | Transforma o caso do texto. |
+| `inverter` | Inverter texto | Inverte texto e palavras. |
+| `lorem` | Lorem ipsum | Texto de exemplo em português. |
+| `hash_texto` | Hash de texto | MD5, SHA-1 e SHA-256 de um texto. |
+| `base64` | Base64 | Codifica e descodifica Base64. |
+| `codigo_barras` | Código de barras | Gera códigos de barras Code 39. |
+| `ip_local` | IP local | Endereço IP e nome da máquina na rede local. |
+| `disco` | Espaço em disco | Espaço livre e usado no disco. |
+| `agua` | Água por dia | Quantidade de água recomendada por dia. |
+| `tabuada` | Tabuada | Pratica a tabuada. |
+| `flashcards` | Flashcards | Cartões de estudo guardados localmente. |
+| `quiz_mat` | Quiz de matemática | Perguntas rápidas de matemática. |
+| `capitais` | Capitais do mundo | Quiz de capitais de países. |
+| `forca` | Jogo da forca | Adivinha a palavra letra a letra. |
+| `adivinha` | Adivinha o número | Adivinha o número secreto. |
+| `reacao` | Teste de reação | Mede o teu tempo de reação. |
+| `campo_minado` | Campo minado | Evita as minas e limpa o campo. |
+| `grelha2048` | 2048 | Junta números iguais até ao 2048. |
+| `sudoku` | Sudoku | Sudoku gerado com verificação. |
+| `desenho` | Desenho | Tela de desenho livre. |
+| `piano` | Piano | Piano de uma oitava com som. |
+| `metronomo` | Metrónomo | Metrónomo com BPM ajustável. |
+| `nether_coords` | Coordenadas Nether | Converte coordenadas Overworld e Nether. |
+| `encantamentos` | Encantamentos Minecraft | Guia offline de encantamentos. |
+| `receitas_mc` | Receitas Minecraft | Guia offline de receitas de crafting. |
 
 The code runs with the signed-in desktop user's operating-system permissions.
 A virtual environment separates Python dependencies; it is not a security

@@ -1,0 +1,11 @@
+{
+  "id": "bases",
+  "name": "Bases numéricas",
+  "description": "Converte entre binário, octal, decimal e hexadecimal.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "campo_minado",
+  "name": "Campo minado",
+  "description": "Evita as minas e limpa o campo.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "piano",
+  "name": "Piano",
+  "description": "Piano de uma oitava com som.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

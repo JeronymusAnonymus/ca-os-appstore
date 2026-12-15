@@ -1,0 +1,11 @@
+{
+  "id": "quiz_mat",
+  "name": "Quiz de matemática",
+  "description": "Perguntas rápidas de matemática.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

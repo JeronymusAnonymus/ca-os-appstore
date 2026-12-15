@@ -1,0 +1,11 @@
+{
+  "id": "flashcards",
+  "name": "Flashcards",
+  "description": "Cartões de estudo guardados localmente.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

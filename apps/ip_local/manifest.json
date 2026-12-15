@@ -1,0 +1,11 @@
+{
+  "id": "ip_local",
+  "name": "IP local",
+  "description": "Endereço IP e nome da máquina na rede local.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

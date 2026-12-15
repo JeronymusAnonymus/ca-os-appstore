@@ -1,0 +1,11 @@
+{
+  "id": "regra_tres",
+  "name": "Regra de três",
+  "description": "Resolve regras de três simples.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

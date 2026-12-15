@@ -1,0 +1,11 @@
+{
+  "id": "dados",
+  "name": "Dados",
+  "description": "Lança dados de vários tamanhos.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

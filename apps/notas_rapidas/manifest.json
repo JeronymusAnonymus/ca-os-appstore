@@ -1,0 +1,11 @@
+{
+  "id": "notas_rapidas",
+  "name": "Notas rápidas",
+  "description": "Notas curtas guardadas localmente.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

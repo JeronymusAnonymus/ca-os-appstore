@@ -1,0 +1,11 @@
+{
+  "id": "adivinha",
+  "name": "Adivinha o número",
+  "description": "Adivinha o número secreto.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

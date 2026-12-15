@@ -1,0 +1,11 @@
+{
+  "id": "inverter",
+  "name": "Inverter texto",
+  "description": "Inverte texto e palavras.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

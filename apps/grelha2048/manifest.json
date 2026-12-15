@@ -1,0 +1,11 @@
+{
+  "id": "grelha2048",
+  "name": "2048",
+  "description": "Junta números iguais até ao 2048.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

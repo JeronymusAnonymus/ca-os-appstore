@@ -1,0 +1,11 @@
+{
+  "id": "lista_compras",
+  "name": "Lista de compras",
+  "description": "Lista de compras guardada localmente.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

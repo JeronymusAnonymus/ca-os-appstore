@@ -1,0 +1,11 @@
+{
+  "id": "cara_coroa",
+  "name": "Cara ou coroa",
+  "description": "Lança uma moeda.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

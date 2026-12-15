@@ -1,0 +1,11 @@
+{
+  "id": "romano",
+  "name": "Números romanos",
+  "description": "Converte números romanos e árabes.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

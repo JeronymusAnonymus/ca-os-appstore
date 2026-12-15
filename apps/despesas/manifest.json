@@ -1,0 +1,11 @@
+{
+  "id": "despesas",
+  "name": "Despesas",
+  "description": "Regista despesas e vê o total.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

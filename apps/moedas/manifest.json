@@ -1,0 +1,11 @@
+{
+  "id": "moedas",
+  "name": "Conversor de moedas",
+  "description": "Converte moedas com taxas offline indicativas.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

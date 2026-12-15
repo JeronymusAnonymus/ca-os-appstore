@@ -1,0 +1,11 @@
+{
+  "id": "hash_texto",
+  "name": "Hash de texto",
+  "description": "MD5, SHA-1 e SHA-256 de um texto.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

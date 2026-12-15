@@ -1,0 +1,11 @@
+{
+  "id": "frase_passe",
+  "name": "Frase-passe",
+  "description": "Gera frases-passe fáceis de memorizar.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

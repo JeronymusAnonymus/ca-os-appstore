@@ -1,0 +1,11 @@
+{
+  "id": "roleta",
+  "name": "Roleta de escolhas",
+  "description": "Escolhe uma opção da tua lista.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

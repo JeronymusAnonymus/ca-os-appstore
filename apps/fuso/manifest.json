@@ -1,0 +1,11 @@
+{
+  "id": "fuso",
+  "name": "Fusos horários",
+  "description": "Hora em várias cidades (offsets fixos).",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

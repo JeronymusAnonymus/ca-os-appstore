@@ -1,0 +1,11 @@
+{
+  "id": "nether_coords",
+  "name": "Coordenadas Nether",
+  "description": "Converte coordenadas Overworld e Nether.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

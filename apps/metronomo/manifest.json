@@ -1,0 +1,11 @@
+{
+  "id": "metronomo",
+  "name": "Metrónomo",
+  "description": "Metrónomo com BPM ajustável.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

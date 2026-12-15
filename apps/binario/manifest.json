@@ -1,0 +1,11 @@
+{
+  "id": "binario",
+  "name": "Texto binário",
+  "description": "Texto para binário e vice-versa.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

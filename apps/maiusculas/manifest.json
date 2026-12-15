@@ -1,0 +1,11 @@
+{
+  "id": "maiusculas",
+  "name": "Maiúsculas e minúsculas",
+  "description": "Transforma o caso do texto.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

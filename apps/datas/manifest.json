@@ -1,0 +1,11 @@
+{
+  "id": "datas",
+  "name": "Diferença de datas",
+  "description": "Dias entre duas datas.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "diario",
+  "name": "Diário",
+  "description": "Diário pessoal guardado localmente.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "uuid",
+  "name": "Gerador UUID",
+  "description": "Gera identificadores UUID v4.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

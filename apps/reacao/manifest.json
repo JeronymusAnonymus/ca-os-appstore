@@ -1,0 +1,11 @@
+{
+  "id": "reacao",
+  "name": "Teste de reação",
+  "description": "Mede o teu tempo de reação.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

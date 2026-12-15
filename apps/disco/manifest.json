@@ -1,0 +1,11 @@
+{
+  "id": "disco",
+  "name": "Espaço em disco",
+  "description": "Espaço livre e usado no disco.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

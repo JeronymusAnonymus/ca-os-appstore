@@ -1,0 +1,11 @@
+{
+  "id": "sudoku",
+  "name": "Sudoku",
+  "description": "Sudoku gerado com verificação.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

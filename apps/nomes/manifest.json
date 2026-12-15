@@ -1,0 +1,11 @@
+{
+  "id": "nomes",
+  "name": "Gerador de nomes",
+  "description": "Nomes aleatórios para personagens e projetos.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

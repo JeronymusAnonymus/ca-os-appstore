@@ -1,0 +1,11 @@
+{
+  "id": "desenho",
+  "name": "Desenho",
+  "description": "Tela de desenho livre.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

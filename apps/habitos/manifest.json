@@ -1,0 +1,11 @@
+{
+  "id": "habitos",
+  "name": "Hábitos",
+  "description": "Regista hábitos diários e sequências.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

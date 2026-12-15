@@ -1,0 +1,11 @@
+{
+  "id": "receitas_mc",
+  "name": "Receitas Minecraft",
+  "description": "Guia offline de receitas de crafting.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

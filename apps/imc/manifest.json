@@ -1,0 +1,11 @@
+{
+  "id": "imc",
+  "name": "IMC",
+  "description": "Calcula o índice de massa corporal.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

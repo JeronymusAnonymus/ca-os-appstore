@@ -1,0 +1,11 @@
+{
+  "id": "lorem",
+  "name": "Lorem ipsum",
+  "description": "Texto de exemplo em português.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

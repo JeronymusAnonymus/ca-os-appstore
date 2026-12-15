@@ -1,0 +1,11 @@
+{
+  "id": "orcamento",
+  "name": "Orçamento mensal",
+  "description": "Planeia o orçamento do mês.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "agua",
+  "name": "Água por dia",
+  "description": "Quantidade de água recomendada por dia.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

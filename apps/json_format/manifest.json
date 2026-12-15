@@ -1,0 +1,11 @@
+{
+  "id": "json_format",
+  "name": "JSON formatador",
+  "description": "Formata e valida JSON.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

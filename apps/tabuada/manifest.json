@@ -1,0 +1,11 @@
+{
+  "id": "tabuada",
+  "name": "Tabuada",
+  "description": "Pratica a tabuada.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

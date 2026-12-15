@@ -1,0 +1,11 @@
+{
+  "id": "base64",
+  "name": "Base64",
+  "description": "Codifica e descodifica Base64.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

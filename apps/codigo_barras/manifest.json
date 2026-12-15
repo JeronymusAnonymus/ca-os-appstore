@@ -1,0 +1,11 @@
+{
+  "id": "codigo_barras",
+  "name": "Código de barras",
+  "description": "Gera códigos de barras Code 39.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

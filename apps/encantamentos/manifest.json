@@ -1,0 +1,11 @@
+{
+  "id": "encantamentos",
+  "name": "Encantamentos Minecraft",
+  "description": "Guia offline de encantamentos.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

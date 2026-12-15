@@ -1,0 +1,11 @@
+{
+  "id": "regex",
+  "name": "Regex tester",
+  "description": "Testa expressões regulares em texto.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}
