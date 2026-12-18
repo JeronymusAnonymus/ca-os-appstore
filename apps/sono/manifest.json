@@ -1,0 +1,11 @@
+{
+  "id": "sono",
+  "name": "Ciclos de sono",
+  "description": "Horas de deitar para acordar em ciclos de 90 min.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

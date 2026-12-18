@@ -1,0 +1,11 @@
+{
+  "id": "geometria",
+  "name": "Geometria",
+  "description": "Área e perímetro de retângulo e círculo.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

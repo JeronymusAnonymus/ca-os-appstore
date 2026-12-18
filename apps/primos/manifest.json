@@ -1,0 +1,11 @@
+{
+  "id": "primos",
+  "name": "Números primos",
+  "description": "Testa primalidade e encontra o primo seguinte.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

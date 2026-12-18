@@ -1,0 +1,11 @@
+{
+  "id": "fracoes",
+  "name": "Frações",
+  "description": "Simplifica frações e mostra o decimal.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

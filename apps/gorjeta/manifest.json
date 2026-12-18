@@ -1,0 +1,11 @@
+{
+  "id": "gorjeta",
+  "name": "Gorjeta e divisão",
+  "description": "Calcula gorjeta e divide a conta por pessoas.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

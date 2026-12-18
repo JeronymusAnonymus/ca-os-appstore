@@ -1,0 +1,11 @@
+{
+  "id": "bateria",
+  "name": "Tempo de carga",
+  "description": "Estimativa do tempo para carregar uma bateria.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

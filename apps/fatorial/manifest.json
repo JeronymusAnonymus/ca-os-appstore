@@ -1,0 +1,11 @@
+{
+  "id": "fatorial",
+  "name": "Fatorial",
+  "description": "Fatorial e combinações de um número.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

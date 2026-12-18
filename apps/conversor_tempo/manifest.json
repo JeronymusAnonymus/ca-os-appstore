@@ -1,0 +1,11 @@
+{
+  "id": "conversor_tempo",
+  "name": "Conversor de tempo",
+  "description": "Segundos, minutos, horas e dias.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

@@ -1,0 +1,11 @@
+{
+  "id": "velocidade",
+  "name": "Velocidade e ritmo",
+  "description": "Converte km/h, m/s e ritmo por km.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

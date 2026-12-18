@@ -1,0 +1,11 @@
+{
+  "id": "calorias",
+  "name": "Calorias diárias",
+  "description": "Estimativa de calorias diárias (indicativa).",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

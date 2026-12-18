@@ -1,0 +1,11 @@
+{
+  "id": "equacao2",
+  "name": "Equação quadrática",
+  "description": "Raízes de ax²+bx+c=0.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

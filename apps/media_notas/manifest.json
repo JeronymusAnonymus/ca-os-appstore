@@ -1,0 +1,11 @@
+{
+  "id": "media_notas",
+  "name": "Média de notas",
+  "description": "Média simples e ponderada de notas.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

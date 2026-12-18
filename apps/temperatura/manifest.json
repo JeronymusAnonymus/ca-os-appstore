@@ -1,0 +1,11 @@
+{
+  "id": "temperatura",
+  "name": "Temperatura",
+  "description": "Converte Celsius, Fahrenheit e Kelvin.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

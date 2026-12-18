@@ -1,0 +1,11 @@
+{
+  "id": "desconto",
+  "name": "Desconto",
+  "description": "Preço final depois de um desconto.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

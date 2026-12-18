@@ -1,0 +1,11 @@
+{
+  "id": "pitagoras",
+  "name": "Pitágoras",
+  "description": "Hipotenusa e catetos de um triângulo retângulo.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

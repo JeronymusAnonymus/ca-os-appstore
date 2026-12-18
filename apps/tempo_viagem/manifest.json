@@ -1,0 +1,11 @@
+{
+  "id": "tempo_viagem",
+  "name": "Tempo de viagem",
+  "description": "Tempo estimado por distância e velocidade.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

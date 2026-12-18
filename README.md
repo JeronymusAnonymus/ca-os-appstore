@@ -123,6 +123,26 @@ when adding or renaming an app.
 | `nether_coords` | Coordenadas Nether | Converte coordenadas Overworld e Nether. |
 | `encantamentos` | Encantamentos Minecraft | Guia offline de encantamentos. |
 | `receitas_mc` | Receitas Minecraft | Guia offline de receitas de crafting. |
+| `gorjeta` | Gorjeta e divisão | Calcula gorjeta e divide a conta por pessoas. |
+| `desconto` | Desconto | Preço final depois de um desconto. |
+| `combustivel` | Combustível | Custo e consumo de uma viagem de carro. |
+| `velocidade` | Velocidade e ritmo | Converte km/h, m/s e ritmo por km. |
+| `temperatura` | Temperatura | Converte Celsius, Fahrenheit e Kelvin. |
+| `geometria` | Geometria | Área e perímetro de retângulo e círculo. |
+| `pitagoras` | Pitágoras | Hipotenusa e catetos de um triângulo retângulo. |
+| `equacao2` | Equação quadrática | Raízes de ax²+bx+c=0. |
+| `media_notas` | Média de notas | Média simples e ponderada de notas. |
+| `primos` | Números primos | Testa primalidade e encontra o primo seguinte. |
+| `fatorial` | Fatorial | Fatorial e combinações de um número. |
+| `mdc_mmc` | MDC e MMC | Máximo divisor comum e mínimo múltiplo comum. |
+| `fracoes` | Frações | Simplifica frações e mostra o decimal. |
+| `tempo_viagem` | Tempo de viagem | Tempo estimado por distância e velocidade. |
+| `calorias` | Calorias diárias | Estimativa de calorias diárias (indicativa). |
+| `sono` | Ciclos de sono | Horas de deitar para acordar em ciclos de 90 min. |
+| `bateria` | Tempo de carga | Estimativa do tempo para carregar uma bateria. |
+| `conversor_tempo` | Conversor de tempo | Segundos, minutos, horas e dias. |
+| `silabas` | Contador de sílabas | Estimativa de sílabas de uma palavra ou frase. |
+| `quiz_bandeiras` | Quiz de bandeiras | Adivinha o país pelas cores da bandeira. |
 
 The code runs with the signed-in desktop user's operating-system permissions.
 A virtual environment separates Python dependencies; it is not a security

@@ -90,6 +90,26 @@ APP_NAMES = {
     "nether_coords": "Coordenadas Nether",
     "encantamentos": "Encantamentos Minecraft",
     "receitas_mc": "Receitas Minecraft",
+    "gorjeta": "Gorjeta e divisão",
+    "desconto": "Desconto",
+    "combustivel": "Combustível",
+    "velocidade": "Velocidade e ritmo",
+    "temperatura": "Temperatura",
+    "geometria": "Geometria",
+    "pitagoras": "Pitágoras",
+    "equacao2": "Equação quadrática",
+    "media_notas": "Média de notas",
+    "primos": "Números primos",
+    "fatorial": "Fatorial",
+    "mdc_mmc": "MDC e MMC",
+    "fracoes": "Frações",
+    "tempo_viagem": "Tempo de viagem",
+    "calorias": "Calorias diárias",
+    "sono": "Ciclos de sono",
+    "bateria": "Tempo de carga",
+    "conversor_tempo": "Conversor de tempo",
+    "silabas": "Contador de sílabas",
+    "quiz_bandeiras": "Quiz de bandeiras",
 }
 MOJANGLES = "Mojangles v2"
 
@@ -605,6 +625,153 @@ LOREM_PT = (
     "precisares de testar tamanhos, margens e quebras de linha."
 )
 
+
+# --- Pure logic for the 20 apps added 2026-12-18 ---
+def _num(v):
+    return float(str(v).replace(",", "."))
+
+def _calc_gorjeta(v):
+    conta, pct, pessoas = _num(v[0]), _num(v[1]), max(1, int(_num(v[2])))
+    total = conta * (1 + pct / 100)
+    return f"Gorjeta: {conta*pct/100:.2f} €\nTotal: {total:.2f} €\nPor pessoa ({pessoas}): {total/pessoas:.2f} €"
+
+def _calc_desconto(v):
+    preco, pct = _num(v[0]), _num(v[1])
+    return f"Desconto: {preco*pct/100:.2f} €\nPreço final: {preco*(1-pct/100):.2f} €"
+
+def _calc_combustivel(v):
+    km, consumo, preco = _num(v[0]), _num(v[1]), _num(v[2])
+    litros = km * consumo / 100
+    return f"Combustível: {litros:.1f} L\nCusto: {litros*preco:.2f} €"
+
+def _calc_velocidade(v):
+    kmh = _num(v[0])
+    ritmo = 60 / kmh if kmh else 0
+    return f"{kmh:g} km/h = {kmh/3.6:.2f} m/s\nRitmo: {int(ritmo)}:{int((ritmo%1)*60):02d} min/km"
+
+def _calc_temperatura(v):
+    c = _num(v[0])
+    return f"{c:g} °C = {c*9/5+32:.1f} °F = {c+273.15:.1f} K"
+
+def _calc_geometria(v):
+    a, b = _num(v[0]), _num(v[1])
+    return (f"Retângulo {a:g}×{b:g}: área {a*b:g}, perímetro {2*(a+b):g}\n"
+            f"Círculo raio {a:g}: área {math.pi*a*a:.2f}, perímetro {2*math.pi*a:.2f}")
+
+def _calc_pitagoras(v):
+    a, b = _num(v[0]), _num(v[1])
+    return f"Hipotenusa: {math.hypot(a,b):.3f}"
+
+def _calc_equacao2(v):
+    a, b, c = _num(v[0]), _num(v[1]), _num(v[2])
+    if a == 0:
+        return "a não pode ser 0."
+    d = b*b - 4*a*c
+    if d < 0:
+        return f"Discriminante {d:g} < 0: sem raízes reais."
+    r = math.sqrt(d)
+    return f"Discriminante: {d:g}\nx1 = {(-b+r)/(2*a):g}\nx2 = {(-b-r)/(2*a):g}"
+
+def _calc_media(v):
+    notas = [_num(x) for x in v[0].replace(";", ",").split(",") if x.strip()]
+    if not notas:
+        return "Escreve pelo menos uma nota."
+    return f"Notas: {len(notas)}\nMédia: {sum(notas)/len(notas):.2f}\nMin {min(notas):g} · Max {max(notas):g}"
+
+def _is_prime(n):
+    if n < 2:
+        return False
+    i = 2
+    while i * i <= n:
+        if n % i == 0:
+            return False
+        i += 1 if i == 2 else 2
+    return True
+
+def _calc_primos(v):
+    n = int(_num(v[0]))
+    nxt = n + 1
+    while not _is_prime(nxt):
+        nxt += 1
+    return f"{n} {'é primo' if _is_prime(n) else 'não é primo'}.\nPrimo seguinte: {nxt}"
+
+def _calc_fatorial(v):
+    n, k = int(_num(v[0])), int(_num(v[1]))
+    if not 0 <= n <= 170:
+        return "n entre 0 e 170."
+    comb = math.comb(n, k) if 0 <= k <= n else 0
+    return f"{n}! = {math.factorial(n)}\nCombinações C({n},{k}) = {comb}"
+
+def _calc_mdc(v):
+    a, b = abs(int(_num(v[0]))), abs(int(_num(v[1])))
+    g = math.gcd(a, b)
+    return f"MDC({a},{b}) = {g}\nMMC = {a*b//g if g else 0}"
+
+def _calc_fracoes(v):
+    a, b = int(_num(v[0])), int(_num(v[1]))
+    if b == 0:
+        return "Denominador não pode ser 0."
+    g = math.gcd(a, b)
+    return f"{a}/{b} = {a//g}/{b//g} = {a/b:.4f}"
+
+def _calc_viagem(v):
+    km, kmh = _num(v[0]), _num(v[1])
+    horas = km / kmh if kmh else 0
+    return f"Tempo: {int(horas)}h {int((horas%1)*60):02d}min (sem paragens)"
+
+def _calc_calorias(v):
+    peso, altura, idade = _num(v[0]), _num(v[1]), _num(v[2])
+    bmr = 10*peso + 6.25*altura - 5*idade + 5
+    return (f"Metabolismo basal ≈ {bmr:.0f} kcal/dia\n"
+            f"Manutenção (atividade leve) ≈ {bmr*1.375:.0f} kcal/dia\n"
+            "Estimativa indicativa, não é conselho médico.")
+
+def _calc_sono(v):
+    h, m = [int(x) for x in v[0].split(":")]
+    acordar = h*60 + m
+    horas = []
+    for ciclos in (6, 5, 4):
+        t = (acordar - ciclos*90 - 15) % (24*60)
+        horas.append(f"{ciclos} ciclos: deitar às {t//60:02d}:{t%60:02d}")
+    return "\n".join(horas) + "\n(+15 min para adormecer)"
+
+def _calc_bateria(v):
+    mah, ma = _num(v[0]), _num(v[1])
+    horas = mah / ma * 1.2 if ma else 0
+    return f"Tempo estimado: {int(horas)}h {int((horas%1)*60):02d}min (com perdas)"
+
+def _calc_tempo(v):
+    s = int(_num(v[0]))
+    d, s2 = divmod(s, 86400); h, s2 = divmod(s2, 3600); m, seg = divmod(s2, 60)
+    return f"{s} s = {d}d {h}h {m}min {seg}s\n= {s/60:.1f} min = {s/3600:.2f} h"
+
+def _calc_silabas(v):
+    texto = v[0].lower()
+    grupos = 0; dentro = False
+    for ch in texto:
+        vogal = ch in "aeiouáéíóúàèìòùâêîôûãõ"
+        if vogal and not dentro:
+            grupos += 1
+        dentro = vogal
+    return f"Estimativa: {max(grupos,1)} sílaba(s) em '{v[0]}' (contagem por grupos de vogais)."
+
+BANDEIRAS = {
+    "portugal": "verde e vermelho, com brasão",
+    "espanha": "vermelho, amarelo, vermelho",
+    "frança": "azul, branco, vermelho (vertical)",
+    "itália": "verde, branco, vermelho (vertical)",
+    "alemanha": "preto, vermelho, amarelo",
+    "brasil": "verde, amarelo, azul com estrelas",
+    "japão": "branco com círculo vermelho",
+    "canadá": "vermelho e branco com folha de ácer",
+}
+def _calc_bandeiras(v):
+    pais = v[0].strip().lower()
+    if pais in BANDEIRAS:
+        return f"Bandeira de {pais.title()}: {BANDEIRAS[pais]}."
+    lista = ", ".join(p.title() for p in BANDEIRAS)
+    return "Escreve um país para veres as cores: " + lista
+
 class CAAStoreApp:
     def __init__(self, app_id):
         if app_id not in APP_NAMES:
@@ -744,6 +911,26 @@ class CAAStoreApp:
             "nether_coords": self._nether_coords,
             "encantamentos": self._encantamentos,
             "receitas_mc": self._receitas_mc,
+            "gorjeta": lambda i="gorjeta": self._simple_app(i),
+            "desconto": lambda i="desconto": self._simple_app(i),
+            "combustivel": lambda i="combustivel": self._simple_app(i),
+            "velocidade": lambda i="velocidade": self._simple_app(i),
+            "temperatura": lambda i="temperatura": self._simple_app(i),
+            "geometria": lambda i="geometria": self._simple_app(i),
+            "pitagoras": lambda i="pitagoras": self._simple_app(i),
+            "equacao2": lambda i="equacao2": self._simple_app(i),
+            "media_notas": lambda i="media_notas": self._simple_app(i),
+            "primos": lambda i="primos": self._simple_app(i),
+            "fatorial": lambda i="fatorial": self._simple_app(i),
+            "mdc_mmc": lambda i="mdc_mmc": self._simple_app(i),
+            "fracoes": lambda i="fracoes": self._simple_app(i),
+            "tempo_viagem": lambda i="tempo_viagem": self._simple_app(i),
+            "calorias": lambda i="calorias": self._simple_app(i),
+            "sono": lambda i="sono": self._simple_app(i),
+            "bateria": lambda i="bateria": self._simple_app(i),
+            "conversor_tempo": lambda i="conversor_tempo": self._simple_app(i),
+            "silabas": lambda i="silabas": self._simple_app(i),
+            "quiz_bandeiras": lambda i="quiz_bandeiras": self._simple_app(i),
         }
         builders[self.app_id]()
 
@@ -2720,6 +2907,41 @@ class CAAStoreApp:
     def _receitas_mc(self):
         self._guide("Receitas de crafting (guia offline)",
                     [(name, recipe) for name, recipe in CRAFTING])
+
+    # --- 20 apps added 2026-12-18 (89 total): data-driven builders ---
+    def _simple_app(self, app_id):
+        specs = {
+            "gorjeta": ([("Conta (€)", "40"), ("Gorjeta (%)", "10"), ("Pessoas", "4")], _calc_gorjeta),
+            "desconto": ([("Preço (€)", "80"), ("Desconto (%)", "25")], _calc_desconto),
+            "combustivel": ([("Distância (km)", "300"), ("Consumo (L/100km)", "6.5"), ("Preço/L (€)", "1.75")], _calc_combustivel),
+            "velocidade": ([("Velocidade (km/h)", "12")], _calc_velocidade),
+            "temperatura": ([("Celsius", "25")], _calc_temperatura),
+            "geometria": ([("Lado/raio", "5"), ("Outro lado (retângulo)", "3")], _calc_geometria),
+            "pitagoras": ([("Cateto a", "3"), ("Cateto b", "4")], _calc_pitagoras),
+            "equacao2": ([("a", "1"), ("b", "-5"), ("c", "6")], _calc_equacao2),
+            "media_notas": ([("Notas separadas por vírgula", "14,16,18")], _calc_media),
+            "primos": ([("Número", "97")], _calc_primos),
+            "fatorial": ([("n", "10"), ("k (combinações)", "3")], _calc_fatorial),
+            "mdc_mmc": ([("a", "36"), ("b", "48")], _calc_mdc),
+            "fracoes": ([("Numerador", "12"), ("Denominador", "18")], _calc_fracoes),
+            "tempo_viagem": ([("Distância (km)", "250"), ("Velocidade média (km/h)", "90")], _calc_viagem),
+            "calorias": ([("Peso (kg)", "60"), ("Altura (cm)", "165"), ("Idade", "20")], _calc_calorias),
+            "sono": ([("Acordar (HH:MM)", "07:00")], _calc_sono),
+            "bateria": ([("Capacidade (mAh)", "5000"), ("Carregador (mA)", "2000")], _calc_bateria),
+            "conversor_tempo": ([("Segundos", "90061")], _calc_tempo),
+            "silabas": ([("Palavra ou frase", "computador")], _calc_silabas),
+            "quiz_bandeiras": ([("País (ou 'pista')", "pista")], _calc_bandeiras),
+        }
+        fields, fn = specs[app_id]
+        entries = [self._field(label, default) for label, default in fields]
+        result = self._result()
+        def go():
+            try:
+                result.configure(text=fn([e.get().strip() for e in entries]))
+            except Exception as error:
+                result.configure(text="Verifica os valores: " + str(error))
+        self._action("Calcular", go)
+        go()
 
     def run(self):
         self.root.mainloop()

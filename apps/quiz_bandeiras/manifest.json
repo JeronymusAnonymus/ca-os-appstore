@@ -1,0 +1,11 @@
+{
+  "id": "quiz_bandeiras",
+  "name": "Quiz de bandeiras",
+  "description": "Adivinha o país pelas cores da bandeira.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

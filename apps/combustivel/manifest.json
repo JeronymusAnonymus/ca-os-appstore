@@ -1,0 +1,11 @@
+{
+  "id": "combustivel",
+  "name": "Combustível",
+  "description": "Custo e consumo de uma viagem de carro.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}

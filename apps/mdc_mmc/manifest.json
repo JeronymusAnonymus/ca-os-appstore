@@ -1,0 +1,11 @@
+{
+  "id": "mdc_mmc",
+  "name": "MDC e MMC",
+  "description": "Máximo divisor comum e mínimo múltiplo comum.",
+  "version": "1.0.0",
+  "entrypoint": "main.py",
+  "files": [
+    "main.py"
+  ],
+  "dependencies": []
+}
